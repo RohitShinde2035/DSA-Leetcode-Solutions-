@@ -2,15 +2,14 @@ class Solution {
 public:
     string removeDuplicates(string s) {
         stack<char> st;
-        int i = 0;
-        while(i<s.size()){
-            if(!st.empty() && st.top() == s[i]) {
+
+        for(char c : s){
+            if(!st.empty() && st.top() == c) {
                 st.pop();
             }
             else{
-                st.push(s[i]);
+                st.push(c);
             }
-            i++;
         }
         string res = "";
         while(!st.empty()){
