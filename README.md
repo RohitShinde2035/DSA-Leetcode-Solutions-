@@ -136,6 +136,7 @@
 | [0735-asteroid-collision](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0735-asteroid-collision/) | Medium |
 | [0739-daily-temperatures](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0739-daily-temperatures/) | Medium |
 | [0844-backspace-string-compare](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0844-backspace-string-compare/) | Easy |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -249,6 +250,7 @@
 | [0647-palindromic-substrings](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0647-palindromic-substrings/) | Medium |
 | [0680-valid-palindrome-ii](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0680-valid-palindrome-ii/) | Easy |
 | [0844-backspace-string-compare](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0844-backspace-string-compare/) | Easy |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
 ## Manacher
 | Problem Name | Difficulty |
 | ------- | ------- |
