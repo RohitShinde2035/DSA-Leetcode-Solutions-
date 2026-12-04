@@ -137,6 +137,7 @@
 | [0739-daily-temperatures](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0739-daily-temperatures/) | Medium |
 | [0844-backspace-string-compare](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0844-backspace-string-compare/) | Easy |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
+| [1544-make-the-string-great](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/1544-make-the-string-great/) | Easy |
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -251,6 +252,7 @@
 | [0680-valid-palindrome-ii](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0680-valid-palindrome-ii/) | Easy |
 | [0844-backspace-string-compare](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0844-backspace-string-compare/) | Easy |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
+| [1544-make-the-string-great](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/1544-make-the-string-great/) | Easy |
 ## Manacher
 | Problem Name | Difficulty |
 | ------- | ------- |
