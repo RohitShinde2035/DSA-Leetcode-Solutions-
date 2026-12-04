@@ -138,6 +138,7 @@
 | [0844-backspace-string-compare](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0844-backspace-string-compare/) | Easy |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
 | [1544-make-the-string-great](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/1544-make-the-string-great/) | Easy |
+| [2696-minimum-string-length-after-removing-substrings](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/2696-minimum-string-length-after-removing-substrings/) | Easy |
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -230,6 +231,7 @@
 | [0735-asteroid-collision](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0735-asteroid-collision/) | Medium |
 | [0844-backspace-string-compare](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0844-backspace-string-compare/) | Easy |
 | [1929-concatenation-of-array](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/1929-concatenation-of-array/) | Easy |
+| [2696-minimum-string-length-after-removing-substrings](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/2696-minimum-string-length-after-removing-substrings/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -253,6 +255,7 @@
 | [0844-backspace-string-compare](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0844-backspace-string-compare/) | Easy |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
 | [1544-make-the-string-great](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/1544-make-the-string-great/) | Easy |
+| [2696-minimum-string-length-after-removing-substrings](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/2696-minimum-string-length-after-removing-substrings/) | Easy |
 ## Manacher
 | Problem Name | Difficulty |
 | ------- | ------- |
