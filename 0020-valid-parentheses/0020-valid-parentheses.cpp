@@ -23,7 +23,7 @@ public:
 };
 
 
-// bruteforce approach
+// bruteforce approach(which shows faster results i.e, beats 100%)
 // class Solution {
 // public:
 //     bool isValid(string s) {
