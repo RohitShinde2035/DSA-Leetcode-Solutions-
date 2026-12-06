@@ -32,7 +32,7 @@ public:
 
 
 
-// Bruteforce approach
+// stack approach
 // class Solution {
 // public:
 //     int longestValidParentheses(string s) {
