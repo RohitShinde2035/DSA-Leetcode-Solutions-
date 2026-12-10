@@ -11,7 +11,8 @@ public:
                 int val = st.top();
                 st.pop();
                 int score = max(2*val, 1);
-                st.top() += score;
+                int top = st.top(); st.pop();
+                st.push(top + score);
             }
         }
         return st.top();
