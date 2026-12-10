@@ -133,6 +133,7 @@
 | [0042-trapping-rain-water](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0042-trapping-rain-water/) | Hard |
 | [0084-largest-rectangle-in-histogram](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
 | [0150-evaluate-reverse-polish-notation](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
+| [0155-min-stack](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0155-min-stack/) | Medium |
 | [0227-basic-calculator-ii](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0227-basic-calculator-ii/) | Medium |
 | [0394-decode-string](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0394-decode-string/) | Medium |
 | [0496-next-greater-element-i](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0496-next-greater-element-i/) | Easy |
@@ -289,4 +290,8 @@
 | [0032-longest-valid-parentheses](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0032-longest-valid-parentheses/) | Hard |
 | [0856-score-of-parentheses](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0856-score-of-parentheses/) | Medium |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
+## Design
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0155-min-stack](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0155-min-stack/) | Medium |
 <!---LeetCode Topics End-->.  
