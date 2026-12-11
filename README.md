@@ -135,6 +135,7 @@
 | [0150-evaluate-reverse-polish-notation](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0155-min-stack](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0155-min-stack/) | Medium |
 | [0227-basic-calculator-ii](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0227-basic-calculator-ii/) | Medium |
+| [0232-implement-queue-using-stacks](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0232-implement-queue-using-stacks/) | Easy |
 | [0394-decode-string](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0394-decode-string/) | Medium |
 | [0496-next-greater-element-i](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0496-next-greater-element-i/) | Easy |
 | [0503-next-greater-element-ii](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0503-next-greater-element-ii/) | Medium |
@@ -198,6 +199,7 @@
 ## Queue
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0232-implement-queue-using-stacks](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0232-implement-queue-using-stacks/) | Easy |
 | [0239-sliding-window-maximum](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0239-sliding-window-maximum/) | Hard |
 | [0918-maximum-sum-circular-subarray](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0918-maximum-sum-circular-subarray/) | Medium |
 ## Heap (Priority Queue)
@@ -294,4 +296,5 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0155-min-stack](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0155-min-stack/) | Medium |
+| [0232-implement-queue-using-stacks](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0232-implement-queue-using-stacks/) | Easy |
 <!---LeetCode Topics End-->.  
