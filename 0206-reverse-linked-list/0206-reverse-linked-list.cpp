@@ -11,17 +11,33 @@
 class Solution {
 public:
     ListNode* reverseList(ListNode* head) {
-        vector<int> arr;
+        ListNode* prev = NULL;
         ListNode* curr = head;
         while(curr != NULL){
-            arr.push_back(curr -> val);
-            curr = curr -> next;
+            ListNode* next = curr -> next;
+            curr -> next = prev;
+            prev = curr;
+            curr = next;
         }
-        curr = head;
-        for(int i = arr.size()-1; i >= 0; i--){
-            curr -> val = arr[i];
-            curr = curr -> next;
-        }
-        return head;
+        return prev;
     }
 };
+
+// bruteforce approach
+// class Solution {
+// public:
+//     ListNode* reverseList(ListNode* head) {
+//         vector<int> arr;
+//         ListNode* curr = head;
+//         while(curr != NULL){
+//             arr.push_back(curr -> val);
+//             curr = curr -> next;
+//         }
+//         curr = head;
+//         for(int i = arr.size()-1; i >= 0; i--){
+//             curr -> val = arr[i];
+//             curr = curr -> next;
+//         }
+//         return head;
+//     }
+// };
