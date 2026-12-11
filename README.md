@@ -122,6 +122,7 @@
 | [0053-maximum-subarray](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0053-maximum-subarray/) | Medium |
 | [0152-maximum-product-subarray](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0152-maximum-product-subarray/) | Medium |
 | [0410-split-array-largest-sum](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0410-split-array-largest-sum/) | Hard |
+| [0509-fibonacci-number](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0509-fibonacci-number/) | Easy |
 | [0647-palindromic-substrings](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0647-palindromic-substrings/) | Medium |
 | [0918-maximum-sum-circular-subarray](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0918-maximum-sum-circular-subarray/) | Medium |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/1749-maximum-absolute-sum-of-any-subarray/) | Medium |
@@ -231,6 +232,7 @@
 | [0150-evaluate-reverse-polish-notation](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0189-rotate-array](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0189-rotate-array/) | Medium |
 | [0227-basic-calculator-ii](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0227-basic-calculator-ii/) | Medium |
+| [0509-fibonacci-number](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0509-fibonacci-number/) | Easy |
 | [0523-continuous-subarray-sum](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0523-continuous-subarray-sum/) | Medium |
 ## Pigeonhole Principle
 | Problem Name | Difficulty |
@@ -288,6 +290,7 @@
 | ------- | ------- |
 | [0206-reverse-linked-list](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0206-reverse-linked-list/) | Easy |
 | [0394-decode-string](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0394-decode-string/) | Medium |
+| [0509-fibonacci-number](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0509-fibonacci-number/) | Easy |
 ## Bracket Sequences
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -305,4 +308,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0206-reverse-linked-list](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0206-reverse-linked-list/) | Easy |
+## Memoization
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0509-fibonacci-number](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0509-fibonacci-number/) | Easy |
 <!---LeetCode Topics End-->.  
