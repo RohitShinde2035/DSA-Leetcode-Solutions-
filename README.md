@@ -286,6 +286,7 @@
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0206-reverse-linked-list](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0206-reverse-linked-list/) | Easy |
 | [0394-decode-string](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0394-decode-string/) | Medium |
 ## Bracket Sequences
 | Problem Name | Difficulty |
@@ -300,4 +301,8 @@
 | [0155-min-stack](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0155-min-stack/) | Medium |
 | [0225-implement-stack-using-queues](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0225-implement-stack-using-queues/) | Easy |
 | [0232-implement-queue-using-stacks](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0232-implement-queue-using-stacks/) | Easy |
+## Linked List
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0206-reverse-linked-list](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0206-reverse-linked-list/) | Easy |
 <!---LeetCode Topics End-->.  
