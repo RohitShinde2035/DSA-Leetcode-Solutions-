@@ -63,6 +63,7 @@
 | [0042-trapping-rain-water](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0042-trapping-rain-water/) | Hard |
 | [0075-sort-colors](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0075-sort-colors/) | Medium |
 | [0125-valid-palindrome](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0125-valid-palindrome/) | Easy |
+| [0160-intersection-of-two-linked-lists](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0189-rotate-array](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0189-rotate-array/) | Medium |
 | [0283-move-zeroes](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0283-move-zeroes/) | Easy |
@@ -163,6 +164,7 @@
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0076-minimum-window-substring](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0076-minimum-window-substring/) | Hard |
+| [0160-intersection-of-two-linked-lists](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [0438-find-all-anagrams-in-a-string](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0438-find-all-anagrams-in-a-string/) | Medium |
 | [0496-next-greater-element-i](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0496-next-greater-element-i/) | Easy |
 | [0523-continuous-subarray-sum](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0523-continuous-subarray-sum/) | Medium |
@@ -309,6 +311,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0019-remove-nth-node-from-end-of-list/) | Medium |
+| [0160-intersection-of-two-linked-lists](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [0206-reverse-linked-list](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0206-reverse-linked-list/) | Easy |
 ## Memoization
 | Problem Name | Difficulty |
