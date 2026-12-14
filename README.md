@@ -45,6 +45,7 @@
 | [1004-max-consecutive-ones-iii](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/1011-capacity-to-ship-packages-within-d-days/) | Medium |
 | [1314-matrix-block-sum](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/1314-matrix-block-sum/) | Medium |
+| [1381-design-a-stack-with-increment-operation](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/1381-design-a-stack-with-increment-operation/) | Medium |
 | [1470-shuffle-the-array](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/1470-shuffle-the-array/) | Easy |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/1482-minimum-number-of-days-to-make-m-bouquets/) | Medium |
 | [1552-magnetic-force-between-two-balls](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/1552-magnetic-force-between-two-balls/) | Medium |
@@ -149,6 +150,7 @@
 | [0856-score-of-parentheses](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0856-score-of-parentheses/) | Medium |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
+| [1381-design-a-stack-with-increment-operation](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/1381-design-a-stack-with-increment-operation/) | Medium |
 | [1544-make-the-string-great](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/1544-make-the-string-great/) | Easy |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/2696-minimum-string-length-after-removing-substrings/) | Easy |
 ## Monotonic Stack
@@ -307,6 +309,7 @@
 | [0155-min-stack](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0155-min-stack/) | Medium |
 | [0225-implement-stack-using-queues](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0225-implement-stack-using-queues/) | Easy |
 | [0232-implement-queue-using-stacks](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0232-implement-queue-using-stacks/) | Easy |
+| [1381-design-a-stack-with-increment-operation](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/1381-design-a-stack-with-increment-operation/) | Medium |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
