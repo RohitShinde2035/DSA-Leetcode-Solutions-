@@ -1,10 +1,13 @@
 class CustomStack {
 public:
-    int stack[1000];
+    vector<int> stack;
+    vector<int> inc;
     int index;
     int maxSize;
     CustomStack(int maxSize) {
         this->maxSize = maxSize;
+        stack.resize(maxSize);
+        inc.resize(maxSize);
         index = -1;
     }
     
@@ -20,15 +23,19 @@ public:
         if(index == -1){
             return -1;
         }
-        int val = stack[index];
-        index --;
-        return val;
+        int result = stack[index] + inc[index];
+        if(index > 0){
+            inc[index-1] += inc[index];
+        }
+        inc[index] = 0;
+        index--;
+        return result;
     }
     
     void increment(int k, int val) {
-        int limit  = min(k, index + 1);
-        for(int i = 0; i < limit; i++){
-            stack[i] += val;
+        int idx  = min(k - 1, index);
+        if(idx >= 0){
+            inc[idx] += val;
         }
     }
 };
@@ -40,3 +47,41 @@ public:
  * int param_2 = obj->pop();
  * obj->increment(k,val);
  */
+
+
+//  bruteforce code
+//  class CustomStack {
+// public:
+//     int stack[1000];
+//     int index;
+//     int maxSize;
+//     CustomStack(int maxSize) {
+//         this->maxSize = maxSize;
+//         index = -1;
+//     }
+    
+//     void push(int x) {
+//         if(index == maxSize - 1){
+//             return ;
+//         }
+//         index++;
+//         stack[index] =  x;
+//     }
+    
+//     int pop() {
+//         if(index == -1){
+//             return -1;
+//         }
+//         int val = stack[index];
+//         index --;
+//         return val;
+//     }
+    
+//     void increment(int k, int val) {
+//         int limit  = min(k, index + 1);
+//         for(int i = 0; i < limit; i++){
+//             stack[i] += val;
+//         }
+//     }
+// };
+
