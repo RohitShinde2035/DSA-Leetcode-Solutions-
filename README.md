@@ -22,6 +22,7 @@
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0189-rotate-array](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0189-rotate-array/) | Medium |
 | [0209-minimum-size-subarray-sum](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0209-minimum-size-subarray-sum/) | Medium |
+| [0229-majority-element-ii](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0229-majority-element-ii/) | Medium |
 | [0238-product-of-array-except-self](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0238-product-of-array-except-self/) | Medium |
 | [0239-sliding-window-maximum](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0239-sliding-window-maximum/) | Hard |
 | [0240-search-a-2d-matrix-ii](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
@@ -100,6 +101,7 @@
 | ------- | ------- |
 | [0015-3sum](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0015-3sum/) | Medium |
 | [0075-sort-colors](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0075-sort-colors/) | Medium |
+| [0229-majority-element-ii](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0229-majority-element-ii/) | Medium |
 | [1552-magnetic-force-between-two-balls](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/1552-magnetic-force-between-two-balls/) | Medium |
 ## Quicksort
 | Problem Name | Difficulty |
@@ -173,6 +175,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0076-minimum-window-substring](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0076-minimum-window-substring/) | Hard |
 | [0160-intersection-of-two-linked-lists](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
+| [0229-majority-element-ii](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0229-majority-element-ii/) | Medium |
 | [0438-find-all-anagrams-in-a-string](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0438-find-all-anagrams-in-a-string/) | Medium |
 | [0496-next-greater-element-i](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0496-next-greater-element-i/) | Easy |
 | [0523-continuous-subarray-sum](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0523-continuous-subarray-sum/) | Medium |
@@ -293,6 +296,7 @@
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0229-majority-element-ii](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0229-majority-element-ii/) | Medium |
 | [0992-subarrays-with-k-different-integers](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0992-subarrays-with-k-different-integers/) | Hard |
 ## Newton's Method
 | Problem Name | Difficulty |
@@ -328,4 +332,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0509-fibonacci-number](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0509-fibonacci-number/) | Easy |
+## Boyer–Moore Majority Vote Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0229-majority-element-ii](https://github.com/RohitShinde2035/DSA-Leetcode-Solutions-/tree/main/0229-majority-element-ii/) | Medium |
 <!---LeetCode Topics End-->.  
